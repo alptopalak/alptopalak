@@ -33,5 +33,5 @@ I help businesses and individuals save time by automating repetitive tasks, extr
 
 ## Let's Work Together
 * 💼 Available for freelance projects & custom scripts
-* 📧 Email: alptopalak@gmail.com
+* 📧 Email: alptopalakk@gmail.com
 * 🔗 LinkedIn: https://www.linkedin.com/in/alp-topalak-000536420/
